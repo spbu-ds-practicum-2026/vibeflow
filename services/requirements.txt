@@ -1,0 +1,7 @@
+PyQt6
+numpy
+opencv-python
+Pillow
+pika
+minio
+openpyxl

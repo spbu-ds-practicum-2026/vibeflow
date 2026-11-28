@@ -1,2 +1,13 @@
 .vscode/
 .idea/
+
+__pycache__/
+*.pyc
+*.pyo
+
+data/
+*.db
+
+results/
+database_report.xlsx
+

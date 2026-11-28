@@ -1,0 +1,25 @@
+PC1 = ""
+PC2 = ""
+
+RABBIT_HOST = PC2
+RABBIT_PORT = 5672
+RABBIT_USER = ""
+RABBIT_PASSWORD = ""
+
+MASTER_EXCHANGE = "master_to_workers"
+WORKER_EXCHANGE = "workers_to_master"
+
+TASKS_QUEUE = "tasks_queue"
+MASTER_QUEUE = "master_queue"
+
+ORIGINALS_ENDPOINT = f"{PC1}:9000"
+RESULTS_ENDPOINT = f"{PC2}:9002"
+
+SILO_USER = ""
+SILO_PASSWORD = ""
+
+ORIGINALS_BUCKET = "originals"
+RESULTS_BUCKET = "results"
+
+TASK_TIMEOUT = 900
+REGION_PADDING = 30
